@@ -36,3 +36,9 @@ Once the notebook finishes, replace `VERSION` with the notebook version printed 
 ~~~bash
 kaggle competitions submit tweet-sentiment-extraction -k YOUR_KAGGLE_USERNAME/tweet-sentiment-extraction-distilbert -v VERSION -f submission.csv -m "DistilBERT sentiment span baseline"
 ~~~
+
+## Notebooks and Kaggle results
+
+| Notebook | Public score | Private score |
+| --- | ---: | ---: |
+| [DistilBERT span extraction](tweet-sentiment-extraction-distilbert.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/tweet-sentiment-extraction-distilbert)) | 0.69202 | 0.69449 |

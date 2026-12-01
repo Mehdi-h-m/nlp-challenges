@@ -36,3 +36,9 @@ Once the notebook finishes, replace `VERSION` with the notebook version printed 
 ~~~bash
 kaggle competitions submit us-patent-phrase-to-phrase-matching -k YOUR_KAGGLE_USERNAME/patent-phrase-matching-distilbert -v VERSION -f submission.csv -m "DistilBERT regression baseline"
 ~~~
+
+## Notebooks and Kaggle results
+
+| Notebook | Public score | Private score |
+| --- | ---: | ---: |
+| [DistilBERT regression](patent-phrase-matching-distilbert.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/patent-phrase-matching-distilbert)) | 0.7339 | 0.7507 |
