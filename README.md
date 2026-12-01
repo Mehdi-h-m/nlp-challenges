@@ -4,12 +4,31 @@ My workspace for Kaggle NLP challenges. It covers multi-label classification, ph
 
 ## Results
 
-| Challenge | Model | Metric | Validation | Kaggle public | Kaggle private | Submission ID |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| [Jigsaw Toxic Comment Classification](#jigsaw-toxic-comment-classification) | TF-IDF + logistic regression | Mean ROC AUC | 0.9812 | 0.97550 | 0.97577 | `58622163` |
-| [Jigsaw Toxic Comment Classification](#jigsaw-toxic-comment-classification) | DistilBERT classification | Mean ROC AUC | 0.9906 | 0.98404 | 0.98449 | `58634677` |
-| [U.S. Patent Phrase to Phrase Matching](PatentPhraseMatching/) | DistilBERT regression | Pearson correlation | 0.76278 | 0.7339 | 0.7507 | `58635351` |
-| [Tweet Sentiment Extraction](TweetSentimentExtraction/) | DistilBERT span extraction | Mean word-level Jaccard | 0.69082 | 0.69202 | 0.69449 | `58635350` |
+Scores come from Kaggle's submission history. A dash means Kaggle did not report a score. Duplicate entries with the same result are listed once. Notebook versions are shown where the submitted version could be verified.
+
+| Challenge | Model | Kaggle public | Kaggle private | Submission ID |
+| --- | --- | ---: | ---: | --- |
+| [Jigsaw Toxic Comment Classification](https://www.kaggle.com/competitions/jigsaw-toxic-comment-classification-challenge) | [TF-IDF + logistic regression](KaggleNotebooks/toxic-comments-baseline-tf-idf-logreg-lb-0-9755.ipynb) | 0.97550 | 0.97577 | `58622163` |
+| [Jigsaw Toxic Comment Classification](https://www.kaggle.com/competitions/jigsaw-toxic-comment-classification-challenge) | [DistilBERT](KaggleNotebooks/fine-tune-distilbert-on-a-4gb-gpu-lb-0-984.ipynb) | 0.98404 | 0.98449 | `58634677` |
+| [U.S. Patent Phrase to Phrase Matching](https://www.kaggle.com/competitions/us-patent-phrase-to-phrase-matching) | [DistilBERT regression](KaggleNotebooks/patent-phrase-matching-distilbert.ipynb) | 0.7339 | 0.7507 | `58635351` |
+| [Tweet Sentiment Extraction](https://www.kaggle.com/competitions/tweet-sentiment-extraction) | [DistilBERT span extraction](KaggleNotebooks/tweet-sentiment-extraction-distilbert.ipynb) | 0.69202 | 0.69449 | `58635350` |
+| [CommonLit Readability Prize](https://www.kaggle.com/competitions/commonlitreadabilityprize) | [DistilBERT v30](KaggleNotebooks/commonlit-readability-distilbert-baseline.ipynb) | 0.560 | 0.554 | `59209341` |
+| [Jigsaw Rate Severity of Toxic Comments](https://www.kaggle.com/competitions/jigsaw-toxic-severity-rating) | [Siamese ranking v50](KaggleNotebooks/jigsaw-toxic-severity-siamese-ranking-baseline.ipynb) | 0.77108 | 0.77303 | `59209424` |
+| [Google QUEST Q&A Labeling](https://www.kaggle.com/competitions/google-quest-challenge) | [DistilBERT v36](KaggleNotebooks/google-quest-distilbert-soft-bce-baseline.ipynb) | 0.30649 | 0.28973 | `59206070` |
+| [Quora Insincere Questions Classification](https://www.kaggle.com/competitions/quora-insincere-questions-classification) | [TF-IDF v17](KaggleNotebooks/quora-insincere-tf-idf-baseline.ipynb) | 0.62972 | 0.63881 | `59210306` |
+| [Jigsaw Multilingual Toxic Comment Classification](https://www.kaggle.com/competitions/jigsaw-multilingual-toxic-comment-classification) | [DistilBERT](KaggleNotebooks/jigsaw-multilingual-distilbert-baseline.ipynb) | 0.8787 | 0.8803 | `59208790` |
+| [Spooky Author Identification](https://www.kaggle.com/competitions/spooky-author-identification) | DistilBERT | 0.46405 | 0.41786 | `59099491` |
+| [Sentiment Analysis on Movie Reviews](https://www.kaggle.com/competitions/sentiment-analysis-on-movie-reviews) | DistilBERT | 0.68652 | 0.68652 | `59104508` |
+| [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started) | DistilBERT | 0.82929 | — | `59099758` |
+| [CrowdFlower Weather Twitter](https://www.kaggle.com/competitions/crowdflower-weather-twitter) | TF-IDF + ridge regression | 0.15768 | 0.15806 | `59123808` |
+| [Bag of Words Meets Bags of Popcorn](https://www.kaggle.com/competitions/word2vec-nlp-tutorial) | TF-IDF + logistic regression | 0.90648 | 0.90648 | `59123622` |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | [Stylometric baseline v2](KaggleNotebooks/name-that-llm-stylometric-baseline-submission.ipynb) | 0.075 | — | `59153475` |
+| [Jigsaw Unintended Bias in Toxicity Classification](https://www.kaggle.com/competitions/jigsaw-unintended-bias-in-toxicity-classification) | [DistilBERT](KaggleNotebooks/jigsaw-unintended-bias-distilbert-baseline.ipynb) | — | — | No scored entry |
+| [LLM Classification Fine-tuning](https://www.kaggle.com/competitions/llm-classification-finetuning) | [TF-IDF](KaggleNotebooks/llm-pairwise-preference-tf-idf-baseline.ipynb) | — | — | No scored entry |
+
+See the [Kaggle notebook archive](KaggleNotebooks/) for source copies and links back to Kaggle.
+
+Earlier local validation scores were 0.9812 and 0.9906 mean ROC AUC for the Jigsaw TF-IDF and DistilBERT models, respectively, 0.76278 Pearson correlation for Patent Matching, and 0.69082 mean word-level Jaccard for Tweet Sentiment Extraction.
 
 Patent Matching and Tweet Sentiment have local training and submission instructions in their project READMEs. The packaging script builds their Kaggle notebooks and attaches the model weights as an offline input. [Patent Matching](PatentPhraseMatching/) · [Tweet Sentiment](TweetSentimentExtraction/) · [Kaggle packaging script](package_kaggle.py)
 
