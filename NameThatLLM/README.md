@@ -13,6 +13,6 @@ Classify generated text by the language model that wrote it. The notebooks explo
 | [Embedding based classification](name-that-llm-embedding-based-classification.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/name-that-llm-embedding-based-classification)) | | |
 | [Perplexity features from open lms](name-that-llm-perplexity-features-from-open-lms.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/name-that-llm-perplexity-features-from-open-lms)) | | |
 | [Stylometric fingerprinting](name-that-llm-stylometric-fingerprinting.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/name-that-llm-stylometric-fingerprinting)) | | |
-| [Tf idf catboost svm ensemble](name-that-llm-tf-idf-catboost-svm-ensemble.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/name-that-llm-tf-idf-catboost-svm-ensemble)) | | |
+| [TF-IDF + CatBoost + SVM v3](name-that-llm-tf-idf-catboost-svm-ensemble.ipynb) ([Kaggle](https://www.kaggle.com/code/hamaimehdi/name-that-llm-tf-idf-catboost-svm-ensemble)) | 0.311 | — |
 
 These notebooks use Kaggle input paths. Open them in Kaggle and attach the competition data and any model inputs listed by the notebook.

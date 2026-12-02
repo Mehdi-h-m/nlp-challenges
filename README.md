@@ -23,8 +23,11 @@ Scores come from Kaggle's submission history. A dash means Kaggle did not report
 | [CrowdFlower Weather Twitter](CrowdFlowerWeatherTwitter/) | [TF-IDF + ridge regression](CrowdFlowerWeatherTwitter/submission.ipynb) | 0.15768 | 0.15806 |
 | [Bag of Words Meets Bags of Popcorn](BagOfWordsMeetsBagsOfPopcorn/) | [TF-IDF + logistic regression](BagOfWordsMeetsBagsOfPopcorn/submission.ipynb) | 0.90648 | 0.90648 |
 | [Name That LLM](NameThatLLM/) | [Stylometric baseline v2](NameThatLLM/name-that-llm-stylometric-baseline-submission.ipynb) | 0.075 | — |
-| [Jigsaw Unintended Bias in Toxicity Classification](JigsawUnintendedBias/) | [DistilBERT](JigsawUnintendedBias/jigsaw-unintended-bias-distilbert-baseline.ipynb) | — | — |
-| [LLM Classification Fine-tuning](LLMClassificationFineTuning/) | [TF-IDF](LLMClassificationFineTuning/llm-pairwise-preference-tf-idf-baseline.ipynb) | — | — |
+| [Name That LLM](NameThatLLM/) | [TF-IDF + CatBoost + SVM v3](NameThatLLM/name-that-llm-tf-idf-catboost-svm-ensemble.ipynb) | 0.311 | — |
+| [Jigsaw Unintended Bias in Toxicity Classification](JigsawUnintendedBias/) | [DistilBERT v9](JigsawUnintendedBias/jigsaw-unintended-bias-distilbert-baseline.ipynb) | 0.00000* | 0.91335 |
+| [LLM Classification Fine-tuning](LLMClassificationFineTuning/) | [TF-IDF v2](LLMClassificationFineTuning/llm-pairwise-preference-tf-idf-baseline.ipynb) | 1.22239 | — |
+
+\* Kaggle returned 0.00000 in the Jigsaw Unintended Bias public score field. The private score was 0.91335. Kaggle did not indicate whether a public evaluation ran.
 
 Earlier local validation scores were 0.9812 and 0.9906 mean ROC AUC for the Jigsaw TF-IDF and DistilBERT models, respectively, 0.76278 Pearson correlation for Patent Matching, and 0.69082 mean word-level Jaccard for Tweet Sentiment Extraction.
 
